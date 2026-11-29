@@ -4,6 +4,7 @@ networks for identifying malicious activities and cyberattacks.
 In this project, you will design, implement, and evaluate machine learning-based 
 intrusion detection systems using the NSL-KDD dataset. 
 You will apply the complete supervised machine learning workflow, including: 
+
   • Data acquisition and exploration 
   • Data preprocessing 
   • Feature engineering 
@@ -20,10 +21,12 @@ connection is labeled as either normal or a specific type of cyberattack. It is 
 for benchmarking machine learning-based IDS systems in academic research. 
 Each record includes 41 network traffic features plus an additional difficulty-level 
 attribute. The features represent: 
+
   • Basic connection attributes (e.g., protocol type, service, duration) 
   • Content-based features (e.g., failed login attempts) 
   • Traffic-based statistical features (e.g., connection counts over time windows) 
 The NSL-KDD dataset contains network connection records labeled as: 
+
   • Normal traffic 
   • Denial of Service (DoS) – attacks that overwhelm system resources 
   • Probe attacks – reconnaissance attempts to gather network information 
@@ -44,6 +47,7 @@ Read the technical papers and book chapter provided to further understand the NS
 dataset and various machine learning algorithms for IDS. 
 Files to Use :
 The NSL-KDD dataset provides pre-split training and testing files: 
+
   • KDDTrain+.txt – pre-designated training dataset 
   • KDDTest+.txt – pre-designated testing dataset 
 Each row represents one network connection record, and each column (feature) is 
