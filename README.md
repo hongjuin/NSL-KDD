@@ -1,4 +1,6 @@
 # NSL-KDD
+Kaggle datasets can be downloaded from:
+  - [https://www.kaggle.com/datasets/hassan06/nslkdd](https://www.kaggle.com/datasets/hassan06/nslkdd)
 Intrusion Detection Systems (IDS) are essential components in modern computer networks for identifying malicious activities and cyberattacks. 
 In this project, you will design, implement, and evaluate machine learning-based intrusion detection systems using the NSL-KDD dataset. 
 You will apply the complete supervised machine learning workflow, including: 
