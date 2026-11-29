@@ -15,6 +15,7 @@ systems. It was designed to address major limitations of the original dataset, s
   - Basic connection attributes (e.g., protocol type, service, duration) 
   - Content-based features (e.g., failed login attempts) 
   - Traffic-based statistical features (e.g., connection counts over time windows) 
+
 The NSL-KDD dataset contains network connection records labeled as: 
 
   - Normal traffic 
